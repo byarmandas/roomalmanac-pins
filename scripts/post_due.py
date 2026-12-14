@@ -15,7 +15,7 @@ curl on stdin, never on the command line.
 """
 import datetime, glob, json, os, subprocess, sys, time
 
-GRAPH = "https://graph.facebook.com/" + os.environ.get("META_GRAPH_VERSION", "v23.0")
+GRAPH = "https://graph.facebook.com/" + os.environ.get("META_GRAPH_VERSION", "v27.0")
 STATE = "social/posted.json"
 MAX_LATE_HOURS = 12
 TOKEN = os.environ.get("META_TOKEN", "")
