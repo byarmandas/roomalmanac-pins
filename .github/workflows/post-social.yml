@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # latest record, not the commit the run was queued on (no double posts)
       - name: Post what's due
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
